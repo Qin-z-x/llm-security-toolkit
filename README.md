@@ -16,3 +16,11 @@
 - B站合集（4 分钟）：https://www.bilibili.com/video/BV1jH1pz4ED7
 
 诚实边界：启发式检测；每项目 THREAT_MODEL/EVIDENCE 有可复现证据。MIT License.
+
+## Demos & discussions
+
+- Video walkthrough (B站, real terminal recordings, Chinese): [AI 说的这 5 句话，可能正在装进你电脑](https://www.bilibili.com/video/BV1qd18zjELF)
+- Zhihu answers with reproducible steps: https://www.zhihu.com/people/qzx-23-84
+- Reproducibility log & failure modes we still miss: [Discussion #2](https://github.com/Qin-Z-x/llm-security-toolkit/discussions/2)
+
+All numbers above can be re-run locally (`python -m failbench validate --strict`, per-repo unit tests); nothing is a vendor benchmark.
