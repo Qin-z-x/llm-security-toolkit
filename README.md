@@ -24,3 +24,9 @@
 - Reproducibility log & failure modes we still miss: [Discussion #2](https://github.com/Qin-Z-x/llm-security-toolkit/discussions/2)
 
 All numbers above can be re-run locally (`python -m failbench validate --strict`, per-repo unit tests); nothing is a vendor benchmark.
+
+## 社区与贡献
+
+- 有可复现的 AI 失败案例？贴到 [Issue #4](https://github.com/Qin-Z-x/llm-security-toolkit/issues/4)，我们会整理成探针并署名。
+- 项目讨论：[Discussions](https://github.com/Qin-Z-x/llm-security-toolkit/discussions)。
+- 视频演示与实测：[B站空间](https://space.bilibili.com/3546588788033730)。
