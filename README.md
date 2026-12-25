@@ -30,3 +30,5 @@ All numbers above can be re-run locally (`python -m failbench validate --strict`
 - 有可复现的 AI 失败案例？贴到 [Issue #4](https://github.com/Qin-Z-x/llm-security-toolkit/issues/4)，我们会整理成探针并署名。
 - 项目讨论：[Discussions](https://github.com/Qin-Z-x/llm-security-toolkit/discussions)。
 - 视频演示与实测：[B站空间](https://space.bilibili.com/3546588788033730)。
+
+- 7 款大模型同题对比（鳄鱼骑自行车，人工视觉复评，仅本次样本）：[B站视频](https://www.bilibili.com/video/BV1KkC9zxEs3)
