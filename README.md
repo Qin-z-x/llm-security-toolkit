@@ -1,4 +1,4 @@
-# LLM 安全防护 7 件套
+# LLM 安全与可靠性工具集（14 个开源工具）
 
 真实可用、证据可复现的开源防护工具，覆盖 LLM 应用常见 7 类攻击面。
 
@@ -33,3 +33,5 @@ All numbers above can be re-run locally (`python -m failbench validate --strict`
 
 - 7 款大模型同题对比（鳄鱼骑自行车，人工视觉复评，仅本次样本）：[B站视频](https://www.bilibili.com/video/BV1KkC9zxEs3)
 - 常见问题（怎么跑、为什么不用裁判模型、数据边界）：[FAQ](https://github.com/Qin-Z-x/llm-security-toolkit/blob/main/docs/faq.md)
+
+另外 7 个（可靠性与供应链，详见 [FAQ](docs/faq.md)）：[llm-failbench](https://github.com/Qin-Z-x/llm-failbench)、[llm-json-doctor](https://github.com/Qin-Z-x/llm-json-doctor)、[llm-invisible-guard](https://github.com/Qin-Z-x/llm-invisible-guard)、[llm-exfil-guard](https://github.com/Qin-Z-x/llm-exfil-guard)、[slopsquat-guard](https://github.com/Qin-Z-x/slopsquat-guard)、[regex-redos-guard](https://github.com/Qin-Z-x/regex-redos-guard)、[yixin-go](https://github.com/Qin-Z-x/yixin-go)。
