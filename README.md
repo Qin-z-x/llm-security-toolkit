@@ -32,3 +32,4 @@ All numbers above can be re-run locally (`python -m failbench validate --strict`
 - 视频演示与实测：[B站空间](https://space.bilibili.com/3546588788033730)。
 
 - 7 款大模型同题对比（鳄鱼骑自行车，人工视觉复评，仅本次样本）：[B站视频](https://www.bilibili.com/video/BV1KkC9zxEs3)
+- 常见问题（怎么跑、为什么不用裁判模型、数据边界）：[FAQ](https://github.com/Qin-Z-x/llm-security-toolkit/blob/main/docs/faq.md)
